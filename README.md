@@ -134,30 +134,23 @@ A curated list of the best open-source AI assistants, self-hosted ChatGPT/Claude
 
 
 
+## Sector Overview & Market Dynamics
+
+The global AI assistant software market is estimated at **$10B–$22.7B in 2026** (depending on scope across standalone assistants and enterprise copilots). The sector is **concentrated at the foundational and distribution layers**—where a handful of tech giants (Microsoft, Google, OpenAI, Anthropic) control the majority of infrastructure and OS-level reach—while **fragmenting horizontally** across thousands of specialized vertical and workflow-specific assistants.
+
 ## SaaS / Hosted Platforms
 
-
-
-* [ChatGPT (OpenAI)](https://chatgpt.com) - Flagship conversational AI assistant featuring GPT reasoning models, Deep Research, Canvas, Advanced Voice Mode, custom GPTs, and web browsing.
-
-* [Claude (Anthropic)](https://claude.ai) - AI assistant renowned for nuanced writing, long-context document analysis, interactive Artifacts, Projects, and Claude Code / MCP integrations.
-
-* [Google Gemini](https://google.com) - Multimodal AI assistant deeply integrated across Google Workspace (Gmail, Docs, Drive, Sheets), Android, and Google Search with Deep Research.
-
-* [Microsoft Copilot](https://microsoft.com) - Everyday and enterprise AI companion embedded across Windows, Edge, Word, Excel, PowerPoint, Outlook, and Teams.
-
-* [Perplexity](https://perplexity.ai) - Conversational AI answer engine and Deep Research platform delivering real-time web answers with inline citations and source verification.
-
-* [Intuit Assist](https://intuit.com) - Generative AI financial and business assistant embedded across QuickBooks, TurboTax, Credit Karma, and Mailchimp to automate bookkeeping and tax tasks.
-
-* [Notion AI](https://notion.so) - Connected workspace AI assistant capable of drafting docs, summarizing wikis, autofilling databases, and answering questions across Notion, Slack, and Google Drive.
-
-* [Jasper](https://jasper.ai) - Enterprise AI marketing and content creation platform tailored for brand-consistent copywriting, campaigns, and content workflows.
-
-* [Poe (Quora)](https://poe.com) - Unified multi-model AI assistant platform giving users access to GPT, Claude, Gemini, Llama, and custom user-created bots in one interface.
-
-* [You.com](https://you.com) - AI-powered productivity and search assistant offering customizable AI agents, multi-model switching, and real-time web research.
-
-* [Grok (xAI)](https://grok.com) - Conversational AI assistant with real-time access to X (Twitter) trends, web search, image generation, and reasoning modes.
-
-* [Pi (Inflection AI)](https://pi.ai) - Personal AI assistant designed for supportive, natural, voice-first conversations and daily brainstorming.
+| Product | Description | Starting Paid Pricing | Free Tier / Trial Limits | Company Size (Valuation / Market Cap) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Microsoft Copilot](https://microsoft.com) | Everyday and enterprise AI companion embedded across Windows, Edge, Word, Excel, PowerPoint, Outlook, and Teams. | **$9.99/mo** (Microsoft 365 Personal) / **$18–$30/user/mo** (M365 Copilot) | **Free forever** via web/Edge/Windows with dynamic daily turn limits; excludes M365 desktop app integration. | **~$3.0T+** Market Cap (Microsoft) |
+| [Google Gemini](https://google.com) | Multimodal AI assistant deeply integrated across Google Workspace (Gmail, Docs, Drive, Sheets), Android, and Google Search with Deep Research. | **$4.99/mo** (Google AI Plus) / **$19.99/mo** (AI Pro) | **Free forever** on Flash models with a dynamic rolling compute allowance and 15 GB shared Google storage. | **~$2.0T+** Market Cap (Alphabet) |
+| [Claude (Anthropic)](https://claude.ai) | AI assistant renowned for nuanced writing, long-context document analysis, interactive Artifacts, Projects, and Claude Code / MCP integrations. | **$20/mo** (Pro, or $200/yr) | **Free forever** on Sonnet/Haiku with a 200K context window, 5 Projects, and a dynamic rolling 5-hour usage window. | **~$1.5T** Market Cap (NASDAQ: ANT) |
+| [ChatGPT (OpenAI)](https://chatgpt.com) | Flagship conversational AI assistant featuring GPT reasoning models, Deep Research, Canvas, Advanced Voice Mode, custom GPTs, and web browsing. | **$20/mo** (Plus) | **Free forever** for standard text chats with web search, limited image generation, and ~3 file uploads/day. | **~$852B–$1.25T** Valuation |
+| [Intuit Assist](https://intuit.com) | Generative AI financial and business assistant embedded across QuickBooks, TurboTax, Credit Karma, and Mailchimp to automate bookkeeping and tax tasks. | **$38/mo** (QuickBooks Online Simple Start) | **No free tier**; requires a paid QuickBooks/Intuit subscription (30-day free trial available on select QuickBooks plans). | **~$180B+** Market Cap (Intuit) |
+| [Grok (xAI)](https://grok.com) | Conversational AI assistant with real-time access to X (Twitter) trends, web search, image generation, and reasoning modes. | **$8–$10/mo** (X/Lite entry) / **$30+/mo** (SuperGrok) | **Free forever** with strict dynamic rate limits on core chat, real-time web/X search, and basic voice modes. | **~$50B+** Valuation (xAI) |
+| [Perplexity](https://perplexity.ai) | Conversational AI answer engine and Deep Research platform delivering real-time web answers with inline citations and source verification. | **$20/mo** (Pro, or $17/mo billed annually) | **Free forever** with unlimited basic searches, **3 Pro Searches/day**, **1 Deep Research/month**, and weekly file upload limits. | **~$20B–$30B** Valuation |
+| [Notion AI](https://notion.so) | Connected workspace AI assistant capable of drafting docs, summarizing wikis, autofilling databases, and answering questions across Notion, Slack, and Google Drive. | **$20/seat/mo** (Business, billed annually; includes full Notion AI) | **Limited AI trial only** on Free/Plus plans (1-person workspace is free forever with unlimited blocks; 2+ members capped at 1,000 blocks). | **$11B** Valuation |
+| [Jasper](https://jasper.ai) | Enterprise AI marketing and content creation platform tailored for brand-consistent copywriting, campaigns, and content workflows. | **$59/seat/mo** (Pro, billed annually; $69/mo monthly) | **No free-forever plan**; **7-day free trial** of the Pro tier (credit card required upfront). | **~$1.5B** Valuation |
+| [Pi (Inflection AI)](https://pi.ai) | Personal AI assistant designed for supportive, natural, voice-first conversations and daily brainstorming. | **Free** (consumer companion; enterprise APIs custom) | **Free forever** for consumer web/mobile voice and text chat with dynamically managed usage caps. | **~$650M+** (Inflection AI) |
+| [Poe (Quora)](https://poe.com) | Unified multi-model AI assistant platform giving users access to GPT, Claude, Gemini, Llama, and custom user-created bots in one interface. | **$4.99/mo** (entry compute-point plan) | **Free forever** with a daily allocation of compute points that reset every 24 hours (unused points do not roll over). | **~$500M** Valuation (Quora/Poe) |
+| [You.com](https://you.com) | AI-powered productivity and search assistant offering customizable AI agents, multi-model switching, and real-time web research. | **$15/mo** (YouPro) | **Limited-query free trial** for consumer chat (sign-in required); developer Web Search API free tier capped at **100 queries/day**. | **~$100M+** Valuation |
